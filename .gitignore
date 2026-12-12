@@ -1,28 +1,36 @@
-# Dependencies
-node_modules/
-.pnp
-.pnp.js
-
-# Build output
-dist/
+# ===== 编译产物（不提交）=====
 build/
 out/
+*.o
+*.obj
+*.exe
+*.out
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.so
+*.dll
+*.dylib
 *.tsbuildinfo
 
-# Logs
-logs/
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
+# ===== 备份 / 临时文件 =====
+*.bak
+*.tmp
+*.temp
+*.orig
+*.rej
+*~
+*.swp
 
-# Environment
-.env
-.env.local
-.env.*.local
-
-# Editor / OS
+# ===== 编辑器 / 操作系统 =====
+# .vscode 里是本机路径相关的调试配置，按机器不同而不同，不入库
 .vscode/*
 !.vscode/extensions.json
 .idea/
@@ -30,13 +38,30 @@ pnpm-debug.log*
 Thumbs.db
 desktop.ini
 
-# Python
+# ===== 工具目录（会话数据，不入库）=====
+.workbuddy-ai/
+
+# ===== 日志 =====
+logs/
+*.log
+
+# ===== 环境变量与密钥（切勿提交）=====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ===== 缓存 =====
+.cache/
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 
-# Misc
+# ===== 压缩包 =====
 *.zip
-*.tmp
-.cache/
+*.rar
+*.7z
